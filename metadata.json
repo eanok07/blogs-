@@ -1,0 +1,7 @@
+{
+  "name": "Eanok Studio",
+  "description": "A high-end blog post editor and AI-powered creative suite featuring rich-text editing, image analysis, and deep-thinking AI assistance with Google Search grounding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
